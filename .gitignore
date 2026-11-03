@@ -16,6 +16,10 @@ node_modules/
 urlsIMG.csv
 COMPARTIENDO_ARTE_videos_y_shorts.csv
 
+# --- Datos personales (nombre + documento de participantes) ---
+# Se importan a Supabase, nunca se versionan.
+compartiendo-arte/supabase/certificados.csv
+
 # --- Temp screenshots ---
 /*..playwright-mcp/
 /*.png
