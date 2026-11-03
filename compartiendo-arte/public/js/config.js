@@ -23,11 +23,15 @@ export const CONFIG = {
   // Insertar aquí el código de embed del asistente IA cuando esté listo.
   AI_EMBED_URL: "",
 
-  // Perfiles de redes sociales. Insertar las URLs cuando el cliente las provea.
+  // Perfiles de redes sociales. Si una URL queda vacía, social.js deja el
+  // icono visible pero deshabilitado con el texto "Próximamente".
+  // Se guardan sin parámetros de tracking (utm_source, _r, _t): solo ensucian
+  // la URL y pueden caducar. Son los enlaces canónicos de cada perfil.
   SOCIAL_URLS: {
-    tiktok: "",
-    instagram: "",
-    facebook: "",
+    tiktok: "https://www.tiktok.com/@compartiendo.arte",
+    instagram: "https://www.instagram.com/corpo_carte",
+    facebook:
+      "https://www.facebook.com/people/Compartiendo-Arte-en-Norte-de-Santander/61577839050681/",
     youtube: "https://www.youtube.com/@compartiendoarte",
   },
 
@@ -55,24 +59,24 @@ export const CONFIG = {
  */
 export const SLIDES = [
   {
-    src: "https://res.cloudinary.com/dvr2fk8w8/image/upload/f_auto,q_auto,c_limit,w_2000/Descubre_tu_talento_transforma_tu_mundo_ppdb3a.png",
-    alt: "Descubre tu talento, transforma tu mundo: imagen de presentación de los procesos de formación artística.",
+    src: "https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670273/IMG_20231028_093942910.jpg",
+    alt: "Fotografía de las actividades formativas y culturales de la Corporación Compartiendo Arte.",
     ancho: 2000,
-    alto: 1125,
+    alto: 1500,
     carga: "eager",
   },
   {
-    src: "https://res.cloudinary.com/dvr2fk8w8/image/upload/f_auto,q_auto,c_limit,w_2000/Gemini_Generated_Image_exah8gexah8gexah_daoeuq.jpg",
-    alt: "Imagen destacada de los talleres y actividades culturales de la Corporación.",
+    src: "https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670740/IMG_20231028_094703118_1.jpg",
+    alt: "Fotografía de las actividades formativas y culturales de la Corporación Compartiendo Arte.",
     ancho: 2000,
-    alto: 1125,
+    alto: 1500,
     carga: "lazy",
   },
   {
-    src: "https://res.cloudinary.com/dvr2fk8w8/image/upload/f_auto,q_auto,c_limit,w_2000/ChatGPT_Image_5_oct_2026_10_18_45_a.m._wwwl3y.png",
-    alt: "Imagen destacada del trabajo de la Corporación con niños, niñas, adolescentes, jóvenes y adultos mayores.",
+    src: "https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793671610/IMG20231102155953.jpg",
+    alt: "Fotografía de las actividades formativas y culturales de la Corporación Compartiendo Arte.",
     ancho: 2000,
-    alto: 800,
+    alto: 1500,
     carga: "lazy",
   },
 ];

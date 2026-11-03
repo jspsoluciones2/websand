@@ -128,6 +128,13 @@ export default {
       }
     }
 
+    // Todo lo que no sea la API son activos estáticos. Delegamos en Workers
+    // Assets para que se aplique `not_found_handling: "404-page"` y una URL
+    // inexistente devuelva 404.html con estado 404 real (nunca un soft 404).
+    if (env.ASSETS) {
+      return env.ASSETS.fetch(request);
+    }
+
     return new Response("No encontrado", { status: 404 });
   },
 };

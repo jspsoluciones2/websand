@@ -6,10 +6,11 @@
   // La URL del proyecto es pública. La service role key NO va acá:
   // se carga con `wrangler secret put SUPABASE_KEY`.
   "vars": {
-    "SUPABASE_URL": "https://pxhgkpikwhomzprolxaq.supabase.co"
+    "SUPABASE_URL": "https://cwuqbhjcrquawqpwipgd.supabase.co"
   },
   "assets": {
     "directory": "./public",
-    "not_found_handling": "single-page-application"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page"
   }
 }
