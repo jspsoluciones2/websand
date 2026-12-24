@@ -1,6 +1,6 @@
 # robots.txt — Compartiendo Arte (Norte de Santander, Colombia)
 # Sitio estático servido por Cloudflare Workers Assets.
-# Índice para asistentes de IA: https://compartiendo-arte.compartiendoarte.workers.dev/llms.txt
+# Índice para asistentes de IA: https://compartiendoarte.org/llms.txt
 
 User-agent: *
 Allow: /
@@ -47,4 +47,4 @@ User-agent: Bingbot
 Allow: /
 Disallow: /api/
 
-Sitemap: https://compartiendo-arte.compartiendoarte.workers.dev/sitemap.xml
+Sitemap: https://compartiendoarte.org/sitemap.xml

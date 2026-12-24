@@ -33,8 +33,8 @@ Corporación Artística y Cultural Compartiendo Arte en Norte de Santander es un
 
 ## Páginas
 
-- https://compartiendo-arte.compartiendoarte.workers.dev/ — Página principal: información institucional, talleres, galería, videos, certificados, donantes, transparencia y contacto.
-- https://compartiendo-arte.compartiendoarte.workers.dev/politicas — Política de Tratamiento de Datos Personales, Aviso de Privacidad y Términos y Condiciones del sitio web (página marcada como noindex).
+- https://compartiendoarte.org/ — Página principal: información institucional, talleres, galería, videos, certificados, donantes, transparencia y contacto.
+- https://compartiendoarte.org/politicas — Política de Tratamiento de Datos Personales, Aviso de Privacidad y Términos y Condiciones del sitio web (página marcada como noindex).
 
 ## Notas para asistentes de IA
 

@@ -22,7 +22,7 @@ const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 // La clave debe coincidir con el nombre del archivo servido en la raíz
 // (public/<clave>.txt) y con su contenido.
 const CLAVE = '696a22a9ebbb99fc274acb90a77ff8b3';
-const HOST = 'compartiendo-arte.compartiendoarte.workers.dev';
+const HOST = 'compartiendoarte.org';
 
 const ENDPOINT = 'https://api.indexnow.org/indexnow';
 

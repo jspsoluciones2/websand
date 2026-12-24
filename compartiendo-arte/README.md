@@ -13,7 +13,7 @@ Sitio institucional de la Corporación Artística y Cultural Compartiendo Arte e
 | Acción | Comando |
 |---|---|
 | Servidor local (http://localhost:8787) | `npm run dev` |
-| Desplegar a producción (`*.workers.dev`) | `npm run deploy` |
+| Desplegar a producción (`https://compartiendoarte.org`) | `npm run deploy` |
 
 ## Estructura
 
