@@ -2,6 +2,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "compartiendo-arte",
   "main": "src/worker.js",
+  // Conservar la URL anterior para redirigir sus enlaces al dominio oficial.
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "compartiendoarte.org", "custom_domain": true },
+    { "pattern": "www.compartiendoarte.org", "custom_domain": true }
+  ],
   "compatibility_date": "2026-10-01",
   // La URL del proyecto es pública. La service role key NO va acá:
   // se carga con `wrangler secret put SUPABASE_KEY`.
@@ -11,6 +18,7 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
+    "run_worker_first": true,
     "not_found_handling": "404-page"
   }
 }

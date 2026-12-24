@@ -1,12 +1,14 @@
 /**
  * Cloudflare Worker — Compartiendo Arte
- * Serves the certificates lookup API. Static assets are served by the
- * Workers assets platform before this Worker runs (see wrangler.jsonc).
+ * Normaliza el dominio antes de atender la API o servir archivos estáticos.
  *
  * Supabase access uses the service role key, which must live ONLY as a Worker
  * secret (`wrangler secret put SUPABASE_KEY`). It never reaches the browser:
  * exposing it would hand over the whole table, bypassing RLS.
  */
+
+const CANONICAL_ORIGIN = "https://compartiendoarte.org";
+const LOCAL_HOSTS = new Set(["localhost", "127.0.0.1", "[::1]"]);
 
 // Simple in-memory rate limiter: max requests per IP inside the window.
 // NOTE: Workers isolates are ephemeral — this Map resets between isolates.
@@ -87,6 +89,11 @@ async function buscarCertificado(env, documento) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    if (url.origin !== CANONICAL_ORIGIN && !LOCAL_HOSTS.has(url.hostname)) {
+      // Destino fijo incluso si la ruta empieza por dos barras.
+      return Response.redirect(CANONICAL_ORIGIN + url.pathname + url.search, 308);
+    }
 
     if (request.method === "GET" && url.pathname === "/api/certificado") {
       const ip = request.headers.get("CF-Connecting-IP") || "desconocida";
