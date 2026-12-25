@@ -60,21 +60,21 @@ export const CONFIG = {
 export const SLIDES = [
   {
     src: "https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670273/IMG_20231028_093942910.jpg",
-    alt: "Fotografía de las actividades formativas y culturales de la Corporación Compartiendo Arte.",
+    alt: "Dos bailarinas extienden sobre el césped sus faldas blancas con franjas amarillas, azules y rojas.",
     ancho: 2000,
     alto: 1500,
     carga: "eager",
   },
   {
     src: "https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670740/IMG_20231028_094703118_1.jpg",
-    alt: "Fotografía de las actividades formativas y culturales de la Corporación Compartiendo Arte.",
+    alt: "Dos participantes con trajes de danza folclórica y sombreros bajo un techo de palma.",
     ancho: 2000,
     alto: 1500,
     carga: "lazy",
   },
   {
     src: "https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793671610/IMG20231102155953.jpg",
-    alt: "Fotografía de las actividades formativas y culturales de la Corporación Compartiendo Arte.",
+    alt: "Grupo de participantes con camisetas negras frente a un telón rojo al aire libre.",
     ancho: 2000,
     alto: 1500,
     carga: "lazy",
@@ -87,8 +87,7 @@ export const SLIDES = [
  * - `id` es el identificador interno y coincide con el que se deriva de la
  *   carpeta del publicId.
  * - `etiqueta` es el texto visible en la barra de filtros.
- * - `fraseAlt` alimenta el atributo alt de cada foto (el CSV no trae
- *   descripciones, así que se compone una frase honesta por categoría).
+ * - `fraseAlt` sirve de respaldo para nuevas fotos sin descripción individual.
  */
 export const CATEGORIAS = [
   { id: "clausura", etiqueta: "Clausura", fraseAlt: "Clausura del proceso formativo 2023" },
@@ -102,8 +101,7 @@ export const CATEGORIAS = [
  * DE DÓNDE SALEN LOS DATOS:
  *   Provienen de `urlsIMG.csv` (raíz del repositorio), que NO se sirve en
  *   producción. Se parseó una sola vez y el resultado quedó embebido aquí como
- *   fuente única de verdad; para actualizar la galería hay que regenerar este
- *   array a partir del CSV.
+ *   fuente de datos de la galería. Conservar cada alt al actualizar las fotos.
  *
  * - `publicId` es el identificador de Cloudinary SIN extensión: se omite a
  *   propósito para que `f_auto` elija el mejor formato (WebP/AVIF) al servir.
@@ -116,59 +114,59 @@ export const CATEGORIAS = [
  * sin public_id duplicados y sin extensión.
  */
 export const GALERIA = [
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163736", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163738", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163752", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163806_1", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163806", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_165803", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_170658", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172342_1", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172342", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172527_1", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172527", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172610", categoria: "clausura" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_092851973", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_092933139", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_093317179", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_093401626", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_093913843", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_093942910", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094201658", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094426366", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094517993", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094604402", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094703118_1", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094704966", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094716066", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_150744865_BURST000_COVER_COMP", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_153316", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_153337", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_153342", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154148", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154217", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154218", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154854", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154903", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102150819", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102152347_1", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102153308", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102155911", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102155953", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102155955_01", categoria: "vestuario" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/HALLOWEEN", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_154210905", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_154212826", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_154215069", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_154220105", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_155505862", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_155535934", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_155537896", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_155544321", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_160043441", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_160057001", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_160206347", categoria: "invitacion" },
-  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_150854", categoria: "vestuario" },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163736", categoria: "clausura", alt: "Participantes con trajes de danza durante la clausura al aire libre." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163738", categoria: "clausura", alt: "Bailarina al centro del campo con el público a un lado." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163752", categoria: "clausura", alt: "Bailarines en parejas sobre el césped frente al público." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163806_1", categoria: "clausura", alt: "Vista general del espacio de danza al aire libre en la clausura." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_163806", categoria: "clausura", alt: "Bailarina con falda oscura al frente de la formación en el campo." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_165803", categoria: "clausura", alt: "Participantes con sombreros y trajes blancos en el campo de la clausura." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_170658", categoria: "clausura", alt: "Grupo con camisetas negras y pantalones azules en plena presentación." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172342_1", categoria: "clausura", alt: "Participantes de la clausura alineados frente a un fondo rojo y blanco." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172342", categoria: "clausura", alt: "Grupo de la clausura reunido junto al telón rojo y blanco." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172527_1", categoria: "clausura", alt: "Grupo en dos niveles frente al cartel y al telón de la clausura." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172527", categoria: "clausura", alt: "Grupo de la clausura posa de pie y de rodillas ante el telón rojo." },
+  { publicId: "proceso-formativo-2023/FOTOS DE CLAUSURA/IMG_20231030_172610", categoria: "clausura", alt: "Participantes de la clausura con camisetas negras y gorras ante el telón." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_092851973", categoria: "vestuario", alt: "Pareja de baile junto a una baranda al aire libre." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_092933139", categoria: "vestuario", alt: "Pareja con sombreros y trajes de danza junto a una baranda de madera." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_093317179", categoria: "vestuario", alt: "Dos bailarinas con faldas blancas y ribetes tricolores junto a una baranda." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_093401626", categoria: "vestuario", alt: "Dos bailarinas alzan sus faldas tricolores junto a la baranda." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_093913843", categoria: "vestuario", alt: "Vista del jardín con dos bailarinas sentadas y sus faldas extendidas." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_093942910", categoria: "vestuario", alt: "Dos bailarinas extienden las faldas tricolores sobre el césped." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094201658", categoria: "vestuario", alt: "Dos bailarinas muestran sus faldas sobre una pasarela de madera." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094426366", categoria: "vestuario", alt: "Bailarina con falda tricolor en el centro de una pasarela." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094517993", categoria: "vestuario", alt: "Pareja en traje de danza y sombrero sobre una pasarela al aire libre." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094604402", categoria: "vestuario", alt: "Dos bailarinas con faldas tricolores abiertas bajo el techo de palma." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094703118_1", categoria: "vestuario", alt: "Bailarines en blanco y negro posan bajo el techo de palma." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094704966", categoria: "vestuario", alt: "Pareja en traje folclórico bajo un techo de palma con sombreros en el suelo." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231028_094716066", categoria: "vestuario", alt: "Dos participantes con sombreros y vestuario de danza sobre un piso de baldosas." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_150744865_BURST000_COVER_COMP", categoria: "vestuario", alt: "Bailarines con sombreros y una participante con vestido amarillo frente al cartel." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_153316", categoria: "vestuario", alt: "Bailarines con sombreros y faldas de colores frente al telón de la clausura." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_153337", categoria: "vestuario", alt: "Dos bailarinas posan con una falda extendida al fondo y otra al frente." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_153342", categoria: "vestuario", alt: "Dos bailarinas muestran el vuelo de sus faldas en el jardín." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154148", categoria: "vestuario", alt: "Dos bailarinas con faldas de colores entre dos participantes de camisa blanca." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154217", categoria: "vestuario", alt: "Cuatro participantes con trajes de danza y faldas de franjas multicolores." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154218", categoria: "vestuario", alt: "Grupo de cuatro con vestuario folclórico delante del telón rojo." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154854", categoria: "vestuario", alt: "Participante con vestido amarillo y negro junto al cartel de la clausura." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_154903", categoria: "vestuario", alt: "Participante con falda negra y blusa amarilla al lado de un cartel blanco." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102150819", categoria: "vestuario", alt: "Grupo en vestuario tradicional con una participante de vestido amarillo al centro." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102152347_1", categoria: "vestuario", alt: "Dos bailarinas con faldas oscuras y cintas de colores frente al telón." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102153308", categoria: "vestuario", alt: "Bailarines con faldas blancas de bordes amarillos, rojos y azules." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102155911", categoria: "vestuario", alt: "Grupo con camisetas negras posa de pie y en cuclillas en el jardín." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102155953", categoria: "vestuario", alt: "Participantes con camisetas negras y gorras en la presentación al aire libre." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG20231102155955_01", categoria: "vestuario", alt: "Retrato de los participantes con gorras y camisetas negras al aire libre." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/HALLOWEEN", categoria: "invitacion", alt: "Grupo con camisetas negras junto a un cartel de Compartiendo Arte." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_154210905", categoria: "invitacion", alt: "Retrato de grupo con sombrero negro para la invitación al taller." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_154212826", categoria: "invitacion", alt: "Tres participantes y una acompañante posan con camisetas negras." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_154215069", categoria: "invitacion", alt: "Grupo con camisetas negras durante la sesión de fotos para la invitación." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_154220105", categoria: "invitacion", alt: "Saludo a la cámara durante la preparación de la invitación al taller." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_155505862", categoria: "invitacion", alt: "Grupo del taller de pie frente a una pared de ladrillo blanco y azul." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_155535934", categoria: "invitacion", alt: "Participantes en dos filas frente a una pared de ladrillo y un cartel." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_155537896", categoria: "invitacion", alt: "Retrato del grupo de camisetas negras junto al cartel vertical del taller." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_155544321", categoria: "invitacion", alt: "Participantes del taller con camisetas negras frente al cartel del proyecto." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_160043441", categoria: "invitacion", alt: "Participantes levantan los brazos durante la sesión de fotos de invitación." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_160057001", categoria: "invitacion", alt: "Participantes con los brazos en alto frente al cartel del taller." },
+  { publicId: "proceso-formativo-2023/TOMA DE FOTOS PARA INVITACIÓN/IMG_20231012_160206347", categoria: "invitacion", alt: "Grupo pequeño junto al cartel del proyecto en la sesión de invitación." },
+  { publicId: "proceso-formativo-2023/FOTOS VESTUARIO/IMG_20231102_150854", categoria: "vestuario", alt: "Grupo con sombreros y faldas oscuras frente al telón rojo." },
 ];
 
 /* Base de entrega de Cloudinary (cuenta dvo5crvec, distinta de la del hero). */
@@ -216,18 +214,18 @@ export const VIDEOS = [
   { id: "l_EU2HU1ckM", titulo: "Módulo 2 · Raíces y memorias en movimiento", duracion: "1:17" },
   { id: "PB0-ANXa2_E", titulo: "Módulo 3 · Ritmos que nos unen", duracion: "1:49" },
   { id: "2IRfS6-MM9A", titulo: "Módulo 5 · La danza que inspira liderazgo", duracion: "1:27" },
-  { id: "88Sn_P1Q_Fc", titulo: "Video memoria · Transforma tu vida a través de la danza", duracion: "6:28" },
-  { id: "7VlMvit8R14", titulo: "Muestra artística del proceso formativo", duracion: "3:16" },
+  { id: "88Sn_P1Q_Fc", titulo: "Transforma tu Vida a Través de la Danza 2.0", duracion: "6:28" },
+  { id: "7VlMvit8R14", titulo: "Transformando Culturas · Muestra de danza", duracion: "3:16" },
   { id: "LSQgRRRZJFc", titulo: "Clausura · Transforma tu vida a través de la danza", duracion: "5:34" },
-  { id: "pesZSikVMHU", titulo: "Invitación a la clausura", duracion: "0:11" },
-  { id: "j_xbctUKbho", titulo: "Resumen · Transformando culturas", duracion: "3:30" },
-  { id: "1BKKNPWggJM", titulo: "Fénix · Transformando vidas a través de la pintura", duracion: "6:36" },
+  { id: "pesZSikVMHU", titulo: "Transformando Culturas · Invitación de archivo", duracion: "0:11" },
+  { id: "j_xbctUKbho", titulo: "Transformando Culturas a Través de la Danza en Zonas Rurales", duracion: "3:30" },
+  { id: "1BKKNPWggJM", titulo: "Fénix · Transformando tu vida a través de la pintura", duracion: "6:36" },
   { id: "YHZBdW-U1BI", titulo: "Ensayos del proceso formativo", duracion: "3:21" },
   { id: "7cYGB8KoNHM", titulo: "Proceso formativo en danza", duracion: "4:00" },
   { id: "w8FJ4CgqJoM", titulo: "Proceso formativo · Compartiendo Arte", duracion: "3:21" },
-  { id: "mXIefShrhww", titulo: "ABC · Convocatoria para organizaciones comunitarias", duracion: "4:32" },
-  { id: "1N_QRJJdSwY", titulo: "Fénix · Convocatoria ICBF", duracion: "2:54" },
-  { id: "uaWJ0oUgO5c", titulo: "Inscripciones · Transformando culturas", duracion: "0:06" },
+  { id: "mXIefShrhww", titulo: "Archivo · Convocatoria para organizaciones comunitarias", duracion: "4:32" },
+  { id: "1N_QRJJdSwY", titulo: "Fénix · Convocatoria ICBF 2023", duracion: "2:54" },
+  { id: "uaWJ0oUgO5c", titulo: "Archivo · Inscripciones de Transformando Culturas", duracion: "0:06" },
 ];
 
 /**
@@ -238,7 +236,7 @@ export const SHORTS = [
   { id: "zrHDEDQVW-c", titulo: "31 de julio de 2026" },
   { id: "lbYfpJc45tg", titulo: "Niños, niñas y adolescentes beneficiarios del proyecto" },
   { id: "gPZ9y2ViWGg", titulo: "Proceso formativo en danza" },
-  { id: "-R1rEerz0VY", titulo: "Convocatoria · Transformando culturas" },
+  { id: "-R1rEerz0VY", titulo: "Archivo · Convocatoria de Transformando Culturas" },
   { id: "bHI2ykuXESI", titulo: "Transforma tu vida a través de la danza" },
 ];
 

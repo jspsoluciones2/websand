@@ -3,19 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Compartiendo Arte | Corporación Artística y Cultural — Norte de Santander</title>
-  <meta name="description" content="Compartiendo Arte ofrece talleres de música, danza, teatro y artes plásticas en comunidades rurales de Norte de Santander, con sede en Cúcuta, Colombia.">
+  <title>Compartiendo Arte | Formación artística en Cúcuta y Norte de Santander</title>
+  <meta name="description" content="Conoce los talleres de música, danza, teatro y artes plásticas de Compartiendo Arte, corporación con sede en la vereda Agua Blanca de Cúcuta, Colombia.">
   <link rel="canonical" href="https://compartiendoarte.org/">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
-  <!-- Verificación de Google Search Console.
-       Pegar acá el <meta name="google-site-verification" content="..."> que entrega
-       Search Console al elegir el método "etiqueta HTML", y desplegar. -->
   <!-- theme-color: valor real de la variable oscura de css/styles.css -->
   <meta name="theme-color" content="#504F4E">
   <meta name="geo.region" content="CO-NSA">
   <meta name="geo.placename" content="Cúcuta">
-  <meta property="og:title" content="Compartiendo Arte — Corporación Artística y Cultural">
-  <meta property="og:description" content="Compartiendo Arte ofrece talleres de música, danza, teatro y artes plásticas en comunidades rurales de Norte de Santander, con sede en Cúcuta, Colombia.">
+  <meta property="og:title" content="Compartiendo Arte | Formación artística en Cúcuta y Norte de Santander">
+  <meta property="og:description" content="Conoce los talleres de música, danza, teatro y artes plásticas de Compartiendo Arte, corporación con sede en la vereda Agua Blanca de Cúcuta, Colombia.">
   <meta property="og:image" content="https://res.cloudinary.com/dvo5crvec/image/upload/f_auto,q_auto,w_300/ISOTIPO_odzqtv.png">
   <meta property="og:image:alt" content="Logotipo de Compartiendo Arte">
   <meta property="og:image:width" content="300">
@@ -25,8 +22,8 @@
   <meta property="og:locale" content="es_CO">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Compartiendo Arte — Corporación Artística y Cultural">
-  <meta name="twitter:description" content="Compartiendo Arte ofrece talleres de música, danza, teatro y artes plásticas en comunidades rurales de Norte de Santander, con sede en Cúcuta, Colombia.">
+  <meta name="twitter:title" content="Compartiendo Arte | Formación artística en Cúcuta y Norte de Santander">
+  <meta name="twitter:description" content="Conoce los talleres de música, danza, teatro y artes plásticas de Compartiendo Arte, corporación con sede en la vereda Agua Blanca de Cúcuta, Colombia.">
   <meta name="twitter:image" content="https://res.cloudinary.com/dvo5crvec/image/upload/f_auto,q_auto,w_300/ISOTIPO_odzqtv.png">
   <meta name="twitter:image:alt" content="Logotipo de Compartiendo Arte">
   <link rel="icon" type="image/png" href="https://res.cloudinary.com/dvo5crvec/image/upload/f_auto,q_auto,w_240/ISOTIPO_odzqtv.png">
@@ -41,10 +38,16 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["NGO", "EducationalOrganization"],
+        "@type": [
+          "NGO",
+          "EducationalOrganization"
+        ],
         "@id": "https://compartiendoarte.org/#organizacion",
         "name": "Corporación Artística y Cultural Compartiendo Arte en Norte de Santander",
-        "alternateName": "Compartiendo Arte",
+        "alternateName": [
+          "Compartiendo Arte",
+          "CORPOCARTE"
+        ],
         "url": "https://compartiendoarte.org/",
         "logo": {
           "@type": "ImageObject",
@@ -55,7 +58,7 @@
         },
         "image": "https://res.cloudinary.com/dvo5crvec/image/upload/f_auto,q_auto,w_300/ISOTIPO_odzqtv.png",
         "description": "Entidad sin ánimo de lucro dedicada a la enseñanza, promoción y fortalecimiento de las expresiones artísticas y culturales, con enfoque de género e inclusión, en las comunidades rurales del Norte de Santander.",
-        "foundingDate": "2021-09-16",
+        "foundingDate": "2021-08-23",
         "taxID": "901.527.000-1",
         "email": "corpocarte@gmail.com",
         "telephone": "+573183084857",
@@ -68,7 +71,8 @@
         },
         "areaServed": {
           "@type": "AdministrativeArea",
-          "name": "Norte de Santander"
+          "name": "Norte de Santander",
+          "@id": "https://compartiendoarte.org/#norte-de-santander"
         },
         "sameAs": [
           "https://www.tiktok.com/@compartiendo.arte",
@@ -92,7 +96,13 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Música",
-                "description": "Talleres de formación e iniciación musical para todas las edades."
+                "description": "Exploramos el ritmo y la expresión musical en talleres de iniciación.",
+                "provider": {
+                  "@id": "https://compartiendoarte.org/#organizacion"
+                },
+                "areaServed": {
+                  "@id": "https://compartiendoarte.org/#norte-de-santander"
+                }
               }
             },
             {
@@ -100,7 +110,13 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Danza",
-                "description": "Danzas folclóricas y tradicionales que celebran nuestra identidad."
+                "description": "Aprendemos danzas folclóricas y compartimos las tradiciones de la región.",
+                "provider": {
+                  "@id": "https://compartiendoarte.org/#organizacion"
+                },
+                "areaServed": {
+                  "@id": "https://compartiendoarte.org/#norte-de-santander"
+                }
               }
             },
             {
@@ -108,7 +124,13 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Teatro",
-                "description": "Expresión escénica y oralidad para desarrollar confianza y creatividad."
+                "description": "Practicamos la expresión corporal y oral para ganar confianza en escena.",
+                "provider": {
+                  "@id": "https://compartiendoarte.org/#organizacion"
+                },
+                "areaServed": {
+                  "@id": "https://compartiendoarte.org/#norte-de-santander"
+                }
               }
             },
             {
@@ -116,11 +138,36 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Artes Plásticas",
-                "description": "Pintura y creación plástica para explorar la libertad creativa."
+                "description": "Usamos la pintura para explorar el color y expresar ideas propias.",
+                "provider": {
+                  "@id": "https://compartiendoarte.org/#organizacion"
+                },
+                "areaServed": {
+                  "@id": "https://compartiendoarte.org/#norte-de-santander"
+                }
               }
             }
           ]
-        }
+        },
+        "legalName": "Corporación Artística y Cultural Compartiendo Arte en Norte de Santander",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Vereda Agua Blanca",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Cúcuta",
+            "addressRegion": "Norte de Santander",
+            "addressCountry": "CO"
+          }
+        },
+        "knowsAbout": [
+          "Formación artística rural",
+          "Danza folclórica",
+          "Música",
+          "Teatro",
+          "Pintura",
+          "Patrimonio cultural de Norte de Santander"
+        ]
       },
       {
         "@type": "WebSite",
@@ -136,8 +183,8 @@
         "@type": "WebPage",
         "@id": "https://compartiendoarte.org/#webpage",
         "url": "https://compartiendoarte.org/",
-        "name": "Compartiendo Arte | Corporación Artística y Cultural — Norte de Santander",
-        "description": "Compartiendo Arte ofrece talleres de música, danza, teatro y artes plásticas en comunidades rurales de Norte de Santander, con sede en Cúcuta, Colombia.",
+        "name": "Compartiendo Arte | Formación artística en Cúcuta y Norte de Santander",
+        "description": "Conoce los talleres de música, danza, teatro y artes plásticas de Compartiendo Arte, corporación con sede en la vereda Agua Blanca de Cúcuta, Colombia.",
         "isPartOf": {
           "@id": "https://compartiendoarte.org/#website"
         },
@@ -146,8 +193,70 @@
         },
         "inLanguage": "es-CO",
         "primaryImageOfPage": {
-          "@id": "https://compartiendoarte.org/#logo"
-        }
+          "@id": "https://compartiendoarte.org/#foto-portada"
+        },
+        "image": [
+          {
+            "@type": "ImageObject",
+            "@id": "https://compartiendoarte.org/#foto-portada",
+            "contentUrl": "https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670273/IMG_20231028_093942910.jpg",
+            "caption": "Dos bailarinas extienden sobre el césped sus faldas blancas con franjas amarillas, azules y rojas."
+          },
+          {
+            "@type": "ImageObject",
+            "contentUrl": "https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670740/IMG_20231028_094703118_1.jpg",
+            "caption": "Dos participantes con trajes de danza folclórica y sombreros bajo un techo de palma."
+          },
+          {
+            "@type": "ImageObject",
+            "contentUrl": "https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793671610/IMG20231102155953.jpg",
+            "caption": "Grupo de participantes con camisetas negras frente a un telón rojo al aire libre."
+          }
+        ],
+        "video": [
+          {
+            "@type": "VideoObject",
+            "name": "Transformando Culturas a Través de la Danza en Zonas Rurales",
+            "description": "Resumen del proceso de formación en danza de Compartiendo Arte en comunidades rurales.",
+            "uploadDate": "2024-12-07T14:24:45-08:00",
+            "duration": "PT3M30S",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://compartiendoarte.org/#organizacion"
+            },
+            "url": "https://www.youtube.com/watch?v=j_xbctUKbho",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/j_xbctUKbho",
+            "thumbnailUrl": "https://i.ytimg.com/vi/j_xbctUKbho/hqdefault.jpg"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Fénix · Transformando tu vida a través de la pintura",
+            "description": "Memoria del proyecto de pintura Fénix de Compartiendo Arte.",
+            "uploadDate": "2024-02-27T20:07:54-08:00",
+            "duration": "PT6M36S",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://compartiendoarte.org/#organizacion"
+            },
+            "url": "https://www.youtube.com/watch?v=1BKKNPWggJM",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/1BKKNPWggJM",
+            "thumbnailUrl": "https://i.ytimg.com/vi/1BKKNPWggJM/hqdefault.jpg"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Transforma tu Vida a Través de la Danza 2.0",
+            "description": "Memoria audiovisual del proceso formativo de danza de Compartiendo Arte.",
+            "uploadDate": "2026-06-26T15:08:57-07:00",
+            "duration": "PT6M28S",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://compartiendoarte.org/#organizacion"
+            },
+            "url": "https://www.youtube.com/watch?v=88Sn_P1Q_Fc",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/88Sn_P1Q_Fc",
+            "thumbnailUrl": "https://i.ytimg.com/vi/88Sn_P1Q_Fc/hqdefault.jpg"
+          }
+        ]
       }
     ]
   }
@@ -205,13 +314,13 @@
       <div class="hero__slider" id="hero-slider" role="group" aria-roledescription="carrusel" aria-label="Imágenes destacadas de Compartiendo Arte" tabindex="-1">
         <div class="hero__slides">
           <figure class="hero__slide es-activa" aria-hidden="false">
-            <img src="https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670273/IMG_20231028_093942910.jpg" alt="Fotografía de las actividades formativas y culturales de la Corporación Compartiendo Arte." width="2000" height="1500" decoding="async" fetchpriority="high" loading="eager">
+            <img src="https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670273/IMG_20231028_093942910.jpg" alt="Dos bailarinas extienden sobre el césped sus faldas blancas con franjas amarillas, azules y rojas." width="2000" height="1500" decoding="async" fetchpriority="high" loading="eager">
           </figure>
           <figure class="hero__slide" aria-hidden="true">
-            <img src="https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670740/IMG_20231028_094703118_1.jpg" alt="Fotografía de las actividades formativas y culturales de la Corporación Compartiendo Arte." width="2000" height="1500" decoding="async" loading="lazy">
+            <img src="https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793670740/IMG_20231028_094703118_1.jpg" alt="Dos participantes con trajes de danza folclórica y sombreros bajo un techo de palma." width="2000" height="1500" decoding="async" loading="lazy">
           </figure>
           <figure class="hero__slide" aria-hidden="true">
-            <img src="https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793671610/IMG20231102155953.jpg" alt="Fotografía de las actividades formativas y culturales de la Corporación Compartiendo Arte." width="2000" height="1500" decoding="async" loading="lazy">
+            <img src="https://res.cloudinary.com/bu3alj5z/image/upload/f_auto,q_auto,c_limit,w_2000/v1793671610/IMG20231102155953.jpg" alt="Grupo de participantes con camisetas negras frente a un telón rojo al aire libre." width="2000" height="1500" decoding="async" loading="lazy">
           </figure>
         </div>
 
@@ -220,7 +329,7 @@
         <div class="hero__contenido">
           <span class="etiqueta-pill etiqueta-pill--celeste hero__etiqueta">Corporación Artística y Cultural</span>
           <h1>Rescatando Tradiciones A Través <span class="palabra-acento">Del Arte</span></h1>
-          <p class="hero__eslogan">Formación artística y cultural con enfoque de género e inclusión, para niños, niñas, adolescentes, jóvenes y adultos mayores del Norte de Santander.</p>
+          <p class="hero__eslogan">Formación artística y cultural con enfoque de género e inclusión en Cúcuta y las comunidades rurales de Norte de Santander.</p>
           <div class="hero__acciones">
             <a class="boton boton--firma" href="#contacto">Contáctanos</a>
             <a class="boton boton--fantasma" href="#sobrenosotros">Conócenos →</a>
@@ -256,7 +365,7 @@
         <div class="cabecera-seccion">
           <span class="etiqueta-pill etiqueta-pill--menta">Quiénes somos</span>
           <h2 id="titulo-sobre">Una corporación que <span class="palabra-acento">transforma</span> vidas</h2>
-          <p class="eslogan">Somos una entidad sin ánimo de lucro constituida en 2021, dedicada a la enseñanza, promoción y fortalecimiento de las expresiones artísticas y culturales en las comunidades rurales de Norte de Santander, con enfoque de género e inclusión.</p>
+          <p class="eslogan">Compartiendo Arte (CORPOCARTE) es una corporación sin ánimo de lucro fundada en 2021 en la vereda Agua Blanca, en la zona rural de Cúcuta, Colombia. Promovemos la música, la danza, el teatro y las artes plásticas en Norte de Santander.</p>
         </div>
 
         <div class="grid grid-mision">
@@ -314,32 +423,31 @@
         <div class="cabecera-seccion">
           <span class="etiqueta-pill etiqueta-pill--melocoton">Qué hacemos</span>
           <h2 id="titulo-servicios">Talleres que <span class="palabra-acento">despiertan</span> talentos</h2>
-          <p class="eslogan">Procesos formativos en las cuatro artes de nuestro isotipo.</p>
+          <p class="eslogan">Talleres de formación artística en comunidades rurales de Norte de Santander.</p>
         </div>
-        <!-- TODO: contenido real de servicios pendiente del cliente -->
         <div class="grid">
           <article class="tarjeta servicio-tarjeta reveal">
             <div class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></div>
             <h3>Música</h3>
-            <p>Talleres de formación e iniciación musical para todas las edades.</p>
+            <p>Exploramos el ritmo y la expresión musical en talleres de iniciación.</p>
             <a href="https://wa.me/573183084857?text=%C2%A1Hola!%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20Corporaci%C3%B3n%20Compartiendo%20Arte" target="_blank" rel="noopener">Más información →</a>
           </article>
           <article class="tarjeta servicio-tarjeta reveal">
             <div class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2.5"></circle><path d="M12 8v5"></path><path d="M12 9.5 6 13"></path><path d="M12 8.5l5-2.5"></path><path d="M12 13l-3.5 7.5"></path><path d="M12 13l4 6.5"></path></svg></div>
             <h3>Danza</h3>
-            <p>Danzas folclóricas y tradicionales que celebran nuestra identidad.</p>
+            <p>Aprendemos danzas folclóricas y compartimos las tradiciones de la región.</p>
             <a href="https://wa.me/573183084857?text=%C2%A1Hola!%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20Corporaci%C3%B3n%20Compartiendo%20Arte" target="_blank" rel="noopener">Más información →</a>
           </article>
           <article class="tarjeta servicio-tarjeta reveal">
             <div class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 10.5c.5.8 1.2 1.2 2 1.2s1.5-.4 2-1.2"></path><path d="M14 13c.8.8 1.8 1.2 2.8 1.1"></path><path d="M9 16.5c1 .8 2 1.2 3 1.2s2-.4 3-1.2"></path><path d="M8 8.5 10 8"></path></svg></div>
             <h3>Teatro</h3>
-            <p>Expresión escénica y oralidad para desarrollar confianza y creatividad.</p>
+            <p>Practicamos la expresión corporal y oral para ganar confianza en escena.</p>
             <a href="https://wa.me/573183084857?text=%C2%A1Hola!%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20Corporaci%C3%B3n%20Compartiendo%20Arte" target="_blank" rel="noopener">Más información →</a>
           </article>
           <article class="tarjeta servicio-tarjeta reveal">
             <div class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg></div>
             <h3>Artes Plásticas</h3>
-            <p>Pintura y creación plástica para explorar la libertad creativa.</p>
+            <p>Usamos la pintura para explorar el color y expresar ideas propias.</p>
             <a href="https://wa.me/573183084857?text=%C2%A1Hola!%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20Corporaci%C3%B3n%20Compartiendo%20Arte" target="_blank" rel="noopener">Más información →</a>
           </article>
         </div>
@@ -352,7 +460,7 @@
         <div class="cabecera-seccion">
           <span class="etiqueta-pill etiqueta-pill--celeste">Memorias</span>
           <h2 id="titulo-galeria">Nuestro mural de <span class="palabra-acento">recuerdos</span></h2>
-          <p class="eslogan">Momentos de nuestros talleres y actividades.</p>
+          <p class="eslogan">Vestuario y clausura de los talleres de 2023 en Norte de Santander.</p>
         </div>
         <div class="galeria__filtros" id="galeria-filtros" role="group" aria-label="Filtrar fotografías por categoría"></div>
         <div class="galeria__carriles" id="galeria-carriles"></div>
@@ -366,7 +474,7 @@
         <div class="cabecera-seccion">
           <span class="etiqueta-pill etiqueta-pill--melocoton">En movimiento</span>
           <h2 id="titulo-videos">Nuestras historias en movimiento</h2>
-          <p class="eslogan">Resúmenes, muestras y convocatorias del proceso formativo.</p>
+          <p class="eslogan">Conoce Transformando Culturas y Transforma tu Vida a Través de la Danza. Descubre también el proyecto de pintura Fénix.</p>
         </div>
         <div class="videos__carriles" id="videos-carril"></div>
         <div class="videos__shorts">
@@ -416,28 +524,27 @@
         <div class="cabecera-seccion">
           <span class="etiqueta-pill etiqueta-pill--melocoton">Apóyanos</span>
           <h2 id="titulo-donantes">Módulo para Donantes e <span class="palabra-acento">Incentivos Tributarios</span></h2>
-          <p class="eslogan">Esta sección está diseñada específicamente para atraer y guiar a las empresas o personas interesadas en donar a nuestra causa.</p>
+          <p class="eslogan">Personas y empresas pueden apoyar la formación artística en las comunidades rurales de Norte de Santander.</p>
         </div>
 
         <div class="grid grid-mision">
           <article class="tarjeta tarjeta--mision reveal">
             <div class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
             <h3>¿Por qué donar a nuestra corporación?</h3>
-            <p>Con tu aporte, nos ayudas a transformar vidas. Te ofrecemos una explicación clara de cómo tus donaciones apoyan directamente el arte y el bienestar comunal.</p>
-            <!-- TODO: añadir aquí un párrafo corto con los proyectos específicos de la corporación (pendiente del cliente) -->
+            <p>Tu aporte apoya los talleres de arte para niños, niñas, adolescentes, jóvenes y adultos mayores. Escríbenos para conocer los proyectos que puedes respaldar.</p>
           </article>
           <article class="tarjeta tarjeta--vision reveal">
             <div class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg></div>
             <span class="etiqueta-pill etiqueta-pill--menta etiqueta-card">Art. 257 · Estatuto Tributario</span>
             <h3>Beneficios Tributarios</h3>
-            <p>Tu solidaridad también te beneficia. Te brindamos toda la información necesaria sobre el certificado de donación y el descuento aplicable en la declaración de renta, conforme al artículo 257 del Estatuto Tributario.</p>
+            <p>Antes de donar, consulta con nuestro equipo los requisitos y las certificaciones aplicables. Los beneficios tributarios dependen del cumplimiento de las condiciones legales.</p>
           </article>
         </div>
 
         <div class="panel-placeholder reveal" id="donacion-form-container">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
           <h4>Formulario de Intención de Donación</h4>
-          <p>Diligencia este formulario breve con los datos de tu empresa o de tu persona antes de efectuar la donación. Muy pronto estará disponible aquí; mientras tanto, escríbenos directamente:</p>
+          <p>Estamos preparando el formulario. Para donar o proponer una alianza con Compartiendo Arte, escríbenos directamente.</p>
           <!-- Insertar aquí el formulario de intención de donación (Tally u otro) cuando el código esté listo -->
           <a class="boton boton--firma" href="https://wa.me/573183084857?text=%C2%A1Hola!%20Quiero%20donar%20a%20la%20Corporaci%C3%B3n%20Compartiendo%20Arte" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.592.149-.123.347-.416.966-.56 1.177-.143.211-.287.235-.534.099-.297-.149-1.255-.463-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"></path></svg>
@@ -453,7 +560,7 @@
         <div class="cabecera-seccion">
           <span class="etiqueta-pill etiqueta-pill--celeste">Régimen Tributario Especial</span>
           <h2 id="titulo-transparencia">Transparencia y <span class="palabra-acento">Documentos</span></h2>
-          <p class="eslogan">En cumplimiento de la ley y para mantener la confianza de nuestros donantes y aliados, presentamos los documentos PDF obligatorios del Régimen Tributario Especial (requisito legal RTE / DIAN).</p>
+          <p class="eslogan">Consulta los documentos institucionales y financieros disponibles en las carpetas de la Corporación. Si una carpeta está vacía, el documento aún está pendiente de publicación.</p>
         </div>
 
         <!-- Mantener las carpetas de Drive y actualizar los PDF dentro de cada una. -->
@@ -515,7 +622,7 @@
           <div class="panel-placeholder" id="panel-tally">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
             <h4>Formulario en preparación</h4>
-            <p>Muy pronto podrás escribirnos desde aquí. Mientras tanto, escríbenos directamente:</p>
+            <p>Para conocer las próximas convocatorias, los lugares de los talleres y cómo inscribirte, escríbenos por WhatsApp.</p>
             <a class="boton boton--whatsapp" href="https://wa.me/573183084857?text=%C2%A1Hola!%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20Corporaci%C3%B3n%20Compartiendo%20Arte" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.592.149-.123.347-.416.966-.56 1.177-.143.211-.287.235-.534.099-.297-.149-1.255-.463-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"></path></svg>
               Escríbenos por WhatsApp

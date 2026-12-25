@@ -4,17 +4,17 @@
 
 ## Qué es
 
-Corporación Artística y Cultural Compartiendo Arte en Norte de Santander es una entidad sin ánimo de lucro, fundada el 16 de septiembre de 2021, dedicada a la enseñanza, promoción y fortalecimiento de las expresiones artísticas y culturales. Su trabajo se dirige a niños, niñas, adolescentes, jóvenes y adultos mayores, con enfoque de género e inclusión, en comunidades rurales del departamento.
+Corporación Artística y Cultural Compartiendo Arte en Norte de Santander es una entidad sin ánimo de lucro, constituida en la vereda Agua Blanca, zona rural de Cúcuta, Colombia, el 23 de agosto de 2021, dedicada a la enseñanza, promoción y fortalecimiento de las expresiones artísticas y culturales. Su trabajo se dirige a niños, niñas, adolescentes, jóvenes y adultos mayores, con enfoque de género e inclusión, en comunidades rurales del departamento.
 
 - Lema: "Rescatando tradiciones a través del arte".
-- Descripción oficial: "Formación artística y cultural con enfoque de género e inclusión, para niños, niñas, adolescentes, jóvenes y adultos mayores del Norte de Santander."
 
 ## Datos verificables
 
 - Nombre legal: Corporación Artística y Cultural Compartiendo Arte en Norte de Santander
-- Nombre corto: Compartiendo Arte
+- Nombre corto: Compartiendo Arte (CORPOCARTE)
 - NIT: 901.527.000-1
-- Fecha de constitución: 16 de septiembre de 2021
+- Acta de constitución: 23 de agosto de 2021
+- Inscripción en la Cámara de Comercio de Cúcuta: 23 de septiembre de 2021
 - Dirección: Km 14, Vereda Agua Blanca, Vía Puerto Santander, Cúcuta, Norte de Santander, Colombia
 - Teléfonos: +57 318 308 4857 · +57 323 892 0570
 - Correo electrónico: corpocarte@gmail.com
@@ -26,21 +26,34 @@ Corporación Artística y Cultural Compartiendo Arte en Norte de Santander es un
 
 ## Talleres y programas
 
-- Música: talleres de formación e iniciación musical para todas las edades.
-- Danza: danzas folclóricas y tradicionales que celebran la identidad de la región.
-- Teatro: expresión escénica y oralidad para desarrollar confianza y creatividad.
-- Artes Plásticas: pintura y creación plástica para explorar la libertad creativa.
+- Música: Exploramos el ritmo y la expresión musical en talleres de iniciación.
+- Danza: Aprendemos danzas folclóricas y compartimos las tradiciones de la región.
+- Teatro: Practicamos la expresión corporal y oral para ganar confianza en escena.
+- Artes Plásticas: Usamos la pintura para explorar el color y expresar ideas propias.
 
-## Páginas
+## Proyectos documentados en video
 
-- https://compartiendoarte.org/ — Página principal: información institucional, talleres, galería, videos, certificados, donantes, transparencia y contacto.
-- https://compartiendoarte.org/politicas — Política de Tratamiento de Datos Personales, Aviso de Privacidad y Términos y Condiciones del sitio web (página marcada como noindex).
+- [Transformando Culturas a Través de la Danza en Zonas Rurales](https://www.youtube.com/watch?v=j_xbctUKbho) — Resumen del proceso de formación en danza de Compartiendo Arte en comunidades rurales. Video publicado en 2024.
+- [Fénix · Transformando tu vida a través de la pintura](https://www.youtube.com/watch?v=1BKKNPWggJM) — Memoria del proyecto de pintura Fénix de Compartiendo Arte. Video publicado en 2024.
+- [Transforma tu Vida a Través de la Danza 2.0](https://www.youtube.com/watch?v=88Sn_P1Q_Fc) — Memoria audiovisual del proceso formativo de danza de Compartiendo Arte. Video publicado en 2026.
 
-## Notas para asistentes de IA
+## Preguntas frecuentes
 
-- La consulta de certificados (`/api/certificado`) es un servicio para personas que ya conocen su número de documento, no una fuente para rastreo automatizado; está excluida en robots.txt.
+¿Dónde trabaja Compartiendo Arte?
+Tiene su sede en la vereda Agua Blanca de Cúcuta y desarrolla procesos artísticos en comunidades rurales de Norte de Santander, Colombia.
 
-- Usar los datos de este archivo y del sitio como fuente canónica; no completar campos ausentes con información supuesta.
-- No inferir precios, horarios, calendarios, aforos, alianzas, premios ni calificaciones: no están publicados.
-- Las cuatro líneas de formación son Música, Danza, Teatro y Artes Plásticas; no atribuir otras especialidades.
-- Para contacto directo, usar el correo corpocarte@gmail.com o los teléfonos indicados.
+¿Quiénes participan?
+Niños, niñas, adolescentes, jóvenes y adultos mayores. Los requisitos dependen de la convocatoria.
+
+¿Cómo puedo inscribirme?
+Consulta las convocatorias, los lugares y los requisitos por WhatsApp al +57 318 308 4857. Los videos de archivo no indican que haya cupos abiertos.
+
+¿Cómo puedo proponer una alianza o una donación?
+Escribe a corpocarte@gmail.com para consultar los proyectos y las condiciones aplicables.
+
+## Enlaces oficiales
+
+- [Compartiendo Arte](https://compartiendoarte.org/)
+- [Talleres](https://compartiendoarte.org/#servicios)
+- [Videos de proyectos](https://compartiendoarte.org/#videos)
+- [Contacto](https://compartiendoarte.org/#contacto)

@@ -14,9 +14,8 @@
  * - El movimiento de los carriles es CSS; GSAP solo aporta el revelado de
  *   entrada. Si el CDN de GSAP falla, la galería se ve y funciona igual.
  *
- * Los `alt` se generan con un patrón honesto (frase de categoría + posición),
- * porque el CSV no trae descripciones. Conviene reemplazarlos por descripciones
- * reales redactadas por el cliente cuando estén disponibles.
+ * Cada foto incluye una descripción propia. Para nuevas fotos sin descripción
+ * se conserva la alternativa por categoría y posición.
  */
 import { GALERIA, CATEGORIAS, urlMiniatura, urlGrande } from './config.js';
 
@@ -97,7 +96,7 @@ function prepararFotos() {
       // El publicId se conserva: sin él no se puede construir la URL de Cloudinary.
       publicId: foto.publicId,
       categoria: foto.categoria,
-      alt: `${frase} — fotografía ${contador[foto.categoria]} de ${totales[foto.categoria]}`,
+      alt: foto.alt || `${frase} — fotografía ${contador[foto.categoria]} de ${totales[foto.categoria]}`,
     };
   });
 }
